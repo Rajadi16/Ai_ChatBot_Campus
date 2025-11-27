@@ -3,34 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Camp - College Helpdesk Chatbot</title>
+    <title>College Helpdesk - AI Assistant</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="container">
-        <div class="chat-header">
-            <h1>🎓 Mi Camp Assistant</h1>
-            <p>Your College Helpdesk Chatbot</p>
-        </div>
+    <!-- Background Animation -->
+    <div class="bg-animation">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
 
-        <div class="chat-box" id="chatBox">
-            <div class="message bot-message">
-                <p>Hello! I'm Mi Camp assistant. I can help you with:</p>
-                <ul>
-                    <li>🚨 Emergency Services (SOS)</li>
-                    <li>📚 Peer-to-Peer Study Help</li>
-                    <li>🗺️ Campus Navigation</li>
-                    <li>🔍 Lost & Found</li>
-                    <li>🚗 Ride Sharing</li>
-                    <li>🍔 Canteen Orders</li>
-                </ul>
-                <p>How can I help you today?</p>
+    <div class="container">
+        <!-- Header -->
+        <div class="chat-header">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">🎓</span>
+                    <div>
+                        <h1>College Helpdesk</h1>
+                        <p class="tagline">Your Smart College Assistant</p>
+                    </div>
+                </div>
+                <button class="clear-btn" onclick="clearChat()" title="Clear Chat">
+                    🗑️
+                </button>
             </div>
         </div>
 
+        <!-- Feature Cards (Quick Actions) -->
+        <div class="quick-actions">
+            <button class="quick-btn" onclick="quickQuery('How to apply for admission')">📝 Admissions</button>
+            <button class="quick-btn" onclick="quickQuery('Exam schedule')">📅 Exams</button>
+            <button class="quick-btn" onclick="quickQuery('Available courses')">📚 Courses</button>
+            <button class="quick-btn" onclick="quickQuery('Fee structure')">💰 Fees</button>
+            <button class="quick-btn" onclick="quickQuery('Contact details')">📞 Contact</button>
+        </div>
+
+        <!-- Chat Box -->
+        <div class="chat-box" id="chatBox">
+            <div class="message bot-message">
+                <div class="message-content">
+                    <p><strong>👋 Welcome to College Helpdesk!</strong></p>
+                    <p>I'm your AI college assistant. I can help you with:</p>
+                    <div class="features-grid">
+                        <div class="feature-item">📝 Admission Process</div>
+                        <div class="feature-item">📅 Exam Schedules</div>
+                        <div class="feature-item">📚 Course Information</div>
+                        <div class="feature-item">💰 Fee Structure</div>
+                        <div class="feature-item">🎓 Scholarships</div>
+                        <div class="feature-item">📞 Contact Details</div>
+                    </div>
+                    <p class="help-text">Try: "How to apply?", "When are exams?", or "Tell me about CSE course" 😊</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Typing Indicator -->
+        <div class="typing-indicator" id="typingIndicator" style="display: none;">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- Input Area -->
         <div class="input-area">
-            <input type="text" id="userInput" placeholder="Type your message..." autocomplete="off">
-            <button onclick="sendMessage()">Send</button>
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Type your message or question..."
+                autocomplete="off"
+                maxlength="500"
+            >
+            <button onclick="sendMessage()" id="sendBtn">
+                <span>Send</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                    <path d="M22 2L11 13M22 2L15 22L11 13M22 2L2 9L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>Powered by AI | RNSIT College Helpdesk</p>
         </div>
     </div>
 

@@ -8,14 +8,16 @@
         "Hey",
         "Good morning",
         "Good afternoon",
+        "Good evening",
         "Is anyone there?",
         "Yo",
-        "Hola"
+        "Hola",
+        "Hi there"
       ],
       "responses": [
-        "Hello! I'm Mi Camp assistant. How can I help you today?",
-        "Hi there! What can I do for you?",
-        "Hey! I'm here to help with campus services. What do you need?"
+        "Hello! Welcome to College Helpdesk. I can assist you with admissions, exam schedules, and course details. How can I help you today?",
+        "Hi there! I'm your college assistant. Ask me about admissions, exams, or course information!",
+        "Hey! I'm here to help with college information. What would you like to know?"
       ]
     },
     {
@@ -26,12 +28,14 @@
         "Goodbye",
         "Thanks bye",
         "Exit",
-        "Quit"
+        "Quit",
+        "See you",
+        "Take care"
       ],
       "responses": [
-        "Goodbye! Have a great day!",
-        "See you later! Take care!",
-        "Bye! Feel free to come back anytime!"
+        "Goodbye! Best of luck with your studies!",
+        "See you later! Feel free to come back anytime you need help!",
+        "Bye! Have a great day ahead!"
       ]
     },
     {
@@ -41,222 +45,352 @@
         "Thank you",
         "That's helpful",
         "Thanks a lot",
-        "Appreciate it"
+        "Appreciate it",
+        "Thank you so much",
+        "Thanks for the help"
       ],
       "responses": [
-        "You're welcome!",
-        "Happy to help!",
-        "Anytime! Let me know if you need anything else."
+        "You're welcome! Happy to help!",
+        "Anytime! Let me know if you need anything else.",
+        "Glad I could assist you!"
       ]
     },
     {
-      "tag": "emergency_sos",
+      "tag": "admissions_general",
       "patterns": [
-        "Emergency",
-        "Help me",
-        "SOS",
-        "I need urgent help",
-        "Call security",
-        "Medical emergency",
-        "Someone is hurt",
-        "Accident happened",
-        "I'm in danger",
-        "Quick help needed"
+        "How to apply",
+        "Admission process",
+        "How do I get admission",
+        "Tell me about admissions",
+        "How to join this college",
+        "Application process",
+        "How to enroll",
+        "Admission procedure",
+        "I want to apply"
       ],
       "responses": [
-        "🚨 EMERGENCY ALERT! Campus Security: 9876543210 | Medical Help: 108 | Stay calm, help is on the way!",
-        "Emergency activated! Security Control Room: 080-12345678 | Share your location if possible.",
-        "SOS received! Contact Security: 9876543210 immediately. Medical emergency? Call 108."
+        "The admission process:\n1. Fill online application form on our website\n2. Submit required documents\n3. Pay application fee\n4. Attend entrance exam/interview\n5. Wait for merit list\n6. Complete admission formalities\n\nWhat specific information do you need?",
+        "To apply for admission:\n- Visit our official website\n- Complete the online application\n- Upload documents (10th, 12th marksheets, ID proof)\n- Pay application fee (₹500)\n- Check admission schedule for entrance test dates\n\nNeed help with any specific step?"
       ]
     },
     {
-      "tag": "peer_help",
+      "tag": "admissions_eligibility",
       "patterns": [
-        "I need help with studies",
-        "Doubt in subject",
-        "Can someone help me with",
-        "Need study partner",
-        "Looking for tutor",
-        "Help with assignment",
-        "Doubt clearance",
-        "Study group",
-        "Anyone good at math?",
-        "Need help in programming"
+        "Eligibility criteria",
+        "Am I eligible",
+        "Who can apply",
+        "Admission requirements",
+        "What marks needed",
+        "Minimum percentage",
+        "Qualification required",
+        "Eligibility for admission"
       ],
       "responses": [
-        "I can connect you with peer helpers! Which subject do you need help with? (Math/Physics/Programming/etc.)",
-        "Great! Students are here to help. Tell me your subject and I'll find someone for you.",
-        "Peer-to-Peer help available! What topic are you struggling with?"
+        "Eligibility criteria:\n\nFor BE/B.Tech:\n- 10+2 with Physics, Chemistry, Mathematics\n- Minimum 45% aggregate (40% for SC/ST)\n- Valid entrance exam score (JEE/KCET)\n\nFor other courses, please specify which program you're interested in.",
+        "General eligibility requirements:\n- Completed 10+2 from recognized board\n- Subject requirements vary by course\n- Minimum percentage: 45% (varies by category)\n- Entrance exam scores may be required\n\nWhich course are you interested in?"
       ]
     },
     {
-      "tag": "campus_navigation",
+      "tag": "admissions_documents",
       "patterns": [
-        "Where is",
-        "How to reach",
-        "Location of",
-        "Find department",
-        "CSE department location",
-        "Library where",
-        "Canteen location",
-        "Principal office",
-        "Computer lab",
-        "Directions to",
-        "Show me the way"
+        "Required documents",
+        "What documents needed",
+        "Documents for admission",
+        "What should I submit",
+        "Papers required",
+        "Document checklist",
+        "What certificates needed"
       ],
       "responses": [
-        "I can help you find any location on campus! Which building/department are you looking for?",
-        "Campus navigation ready! Tell me where you want to go.",
-        "I'll guide you! What location do you need? (CSE Dept/Library/Canteen/Labs/Admin Block)"
+        "Required documents for admission:\n\n1. 10th & 12th marksheets (originals + photocopies)\n2. Transfer Certificate (TC)\n3. Migration Certificate\n4. Entrance exam scorecard\n5. Caste certificate (if applicable)\n6. Aadhar card\n7. Recent passport-size photographs (4 copies)\n8. Income certificate (for fee concession)\n\nPlease bring originals for verification!",
+        "Document checklist:\n✓ Academic certificates (10th, 12th)\n✓ Transfer & Migration certificates\n✓ ID proof (Aadhar/PAN)\n✓ Entrance exam results\n✓ Category certificates if applicable\n✓ Passport photos\n✓ Character certificate from previous institution"
       ]
     },
     {
-      "tag": "campus_cse",
+      "tag": "admissions_deadline",
       "patterns": [
-        "CSE department",
+        "Admission deadline",
+        "Last date to apply",
+        "When is admission",
+        "Application deadline",
+        "Last date for admission",
+        "When does admission close",
+        "Important dates"
+      ],
+      "responses": [
+        "Important Admission Dates 2024:\n\n- Application Start: May 1st\n- Application Deadline: June 30th\n- Entrance Exam: July 15th\n- Merit List Release: July 25th\n- Admission Process: August 1-15th\n- Classes Begin: August 20th\n\nDon't miss the deadlines!",
+        "Admission Timeline:\n📅 Applications Open: May 1st\n📅 Last Date: June 30th\n📅 Counseling: First week of August\n📅 Class Commencement: August 20th\n\nApply early to avoid last-minute rush!"
+      ]
+    },
+    {
+      "tag": "admissions_fee",
+      "patterns": [
+        "Admission fee",
+        "How much fees",
+        "Fee structure",
+        "College fees",
+        "Tuition fees",
+        "How much to pay",
+        "Cost of admission",
+        "Fee details"
+      ],
+      "responses": [
+        "Fee Structure (Annual):\n\nBE/B.Tech: ₹1,20,000\n- Tuition Fee: ₹1,00,000\n- Other charges: ₹20,000\n\nAdditional:\n- Application Fee: ₹500\n- Admission Fee: ₹5,000 (one-time)\n- Caution Deposit: ₹5,000 (refundable)\n\nScholarships available for eligible students!",
+        "College Fee Details:\n💰 Tuition: ₹1,00,000/year\n💰 Development Fee: ₹15,000\n💰 Lab Fee: ₹5,000\n\nTotal: ₹1,20,000 per academic year\n\nFee concessions available for SC/ST and economically weaker sections."
+      ]
+    },
+    {
+      "tag": "admissions_scholarship",
+      "patterns": [
+        "Scholarship available",
+        "Financial aid",
+        "Fee concession",
+        "Scholarship criteria",
+        "How to get scholarship",
+        "Help with fees"
+      ],
+      "responses": [
+        "Scholarship Opportunities:\n\n1. Merit-based: 50-100% fee waiver for top scorers\n2. SC/ST/OBC: Government quota scholarships\n3. Economically Weaker Section (EWS): Up to 75% concession\n4. Sports/Cultural: Special scholarships\n\nContact admission office with your documents for scholarship applications.",
+        "Financial assistance available:\n✓ Government scholarships for reserved categories\n✓ Merit scholarships for academic excellence\n✓ Need-based scholarships (income criteria)\n✓ Special scholarships for sports/NCC/NSS\n\nApply during admission process with required certificates."
+      ]
+    },
+    {
+      "tag": "exam_schedule",
+      "patterns": [
+        "Exam schedule",
+        "When is exam",
+        "Exam dates",
+        "Exam timetable",
+        "When are exams",
+        "Test dates",
+        "Upcoming exams"
+      ],
+      "responses": [
+        "Exam Schedule - Semester Exams:\n\n📚 Mid-Term Exams: September 15-25\n📚 End-Term Exams: December 1-15 (Odd Sem)\n📚 End-Term Exams: May 1-15 (Even Sem)\n\nDetailed timetable will be published 15 days before exams on the college notice board and website.",
+        "Examination Calendar:\n\n- Internal Assessment Tests: Monthly\n- Mid-Semester: Mid-October & Mid-March\n- Final Semester: December & May\n\nCheck your department notice board for subject-wise timetable!"
+      ]
+    },
+    {
+      "tag": "exam_pattern",
+      "patterns": [
+        "Exam pattern",
+        "How are exams conducted",
+        "Exam format",
+        "Question paper pattern",
+        "Marking scheme",
+        "Exam structure"
+      ],
+      "responses": [
+        "Examination Pattern:\n\n- Duration: 3 hours per paper\n- Total Marks: 100 (Internal: 40, External: 60)\n- Question Types: MCQs, Short answers, Long answers\n- Pass Marks: 40% (minimum 35% in external)\n\nInternal marks include:\n- Tests: 20 marks\n- Assignments: 10 marks\n- Attendance: 10 marks",
+        "Exam Structure:\n📝 Total: 100 marks per subject\n📝 Internal Assessment: 40 marks (tests, assignments, attendance)\n📝 End Semester: 60 marks (written exam)\n📝 Pass percentage: 40% overall\n\nEach paper is 3 hours long with a mix of objective and descriptive questions."
+      ]
+    },
+    {
+      "tag": "exam_results",
+      "patterns": [
+        "When will results come",
+        "Result date",
+        "How to check results",
+        "Result declaration",
+        "When are results out",
+        "Result status"
+      ],
+      "responses": [
+        "Exam Results:\n\n- Results are usually declared within 30-45 days after exams\n- Check on college website: www.college.edu.in/results\n- Enter your Roll Number and Date of Birth\n- Results also displayed on department notice boards\n\nFor any discrepancies, contact the examination cell within 7 days.",
+        "To check your results:\n1. Visit college website\n2. Go to 'Examinations' > 'Results'\n3. Enter credentials (Roll No. & DOB)\n4. Download marksheet\n\nResults typically available 4-6 weeks after exams. You'll receive SMS notification!"
+      ]
+    },
+    {
+      "tag": "exam_revaluation",
+      "patterns": [
+        "Revaluation",
+        "Challenge results",
+        "Re-evaluation process",
+        "How to apply for revaluation",
+        "Rechecking",
+        "Photocopy of answer sheet"
+      ],
+      "responses": [
+        "Revaluation Process:\n\n1. Apply within 7 days of result declaration\n2. Fill revaluation form (available at exam cell)\n3. Pay fee: ₹500 per subject\n4. Results in 15-20 days\n\nOptions:\n- Photocopy of answer sheet: ₹300\n- Re-totaling: ₹200\n- Complete revaluation: ₹500\n\nNo changes in 90% of cases. Apply wisely!",
+        "For revaluation:\n✓ Window: 7 days from result date\n✓ Fee: ₹500 per paper\n✓ Submit form to examination cell\n✓ Revised results in 2-3 weeks\n\nYou can also request answer sheet photocopy separately (₹300)."
+      ]
+    },
+    {
+      "tag": "exam_admit_card",
+      "patterns": [
+        "Admit card",
+        "Hall ticket",
+        "How to download admit card",
+        "Where is my admit card",
+        "Exam hall ticket"
+      ],
+      "responses": [
+        "Admit Card Information:\n\n- Available 10 days before exams\n- Download from college website\n- Login with Roll Number\n- Take printout (mandatory for exam)\n- Contains: Exam schedule, Roll No., Photo, Instructions\n\nWithout admit card, you won't be allowed in exam hall!",
+        "To download Admit Card:\n1. Visit college website\n2. Student Portal > Examinations\n3. Click 'Download Admit Card'\n4. Enter Roll Number\n5. Print and bring to exam\n\nAvailable 1-2 weeks before exams. Keep it safe!"
+      ]
+    },
+    {
+      "tag": "course_list",
+      "patterns": [
+        "What courses available",
+        "Available courses",
+        "Course list",
+        "Programs offered",
+        "What can I study",
+        "Courses in college",
+        "Degree programs"
+      ],
+      "responses": [
+        "Courses Offered:\n\nUndergraduate (BE/B.Tech):\n- Computer Science Engineering (CSE)\n- Electronics & Communication (ECE)\n- Mechanical Engineering (ME)\n- Civil Engineering (CE)\n- Information Science (ISE)\n\nPostgraduate (M.Tech):\n- Computer Science\n- VLSI Design\n- Structural Engineering\n\nWhich course interests you?",
+        "Available Programs:\n\n🎓 BE/B.Tech (4 years):\n- CSE, ISE, ECE, EEE, ME, CE\n\n🎓 M.Tech (2 years):\n- Computer Science, Digital Electronics, Structural Engineering\n\n🎓 MBA (2 years)\n\nTell me which one you'd like to know more about!"
+      ]
+    },
+    {
+      "tag": "course_cse",
+      "patterns": [
+        "CSE course",
         "Computer science",
-        "Where is CSE",
-        "CS department location"
+        "Tell me about CSE",
+        "Computer science engineering",
+        "CSE details",
+        "CSE syllabus"
       ],
       "responses": [
-        "CSE Department: Main Block, 3rd Floor, Room 301-320. Take the east staircase.",
-        "Computer Science Dept is on 3rd floor of Main Building. Office timings: 9 AM - 5 PM"
+        "Computer Science Engineering (CSE):\n\nDuration: 4 years (8 semesters)\nSeats: 120\n\nKey Subjects:\n- Programming (C, C++, Java, Python)\n- Data Structures & Algorithms\n- Database Management Systems\n- Operating Systems\n- Computer Networks\n- Machine Learning & AI\n- Web Technologies\n\nCareer: Software Developer, Data Scientist, System Engineer, etc.",
+        "CSE Program Highlights:\n💻 Duration: 4 years\n💻 Focus: Software, AI, Data Science, Web Development\n💻 Labs: Well-equipped computer labs\n💻 Placements: Top IT companies recruit\n\nCore Topics: Programming, DSA, DBMS, ML, Cloud Computing\n\nGreat choice for tech enthusiasts!"
       ]
     },
     {
-      "tag": "campus_library",
+      "tag": "course_ece",
       "patterns": [
-        "Library",
-        "Where is library",
-        "Library location",
-        "Central library"
+        "ECE course",
+        "Electronics and communication",
+        "Tell me about ECE",
+        "ECE details",
+        "Electronics engineering"
       ],
       "responses": [
-        "Central Library: Ground Floor, Academic Block A. Open: 8 AM - 8 PM on weekdays.",
-        "Library is in Academic Block A, ground floor. Entry from main gate side."
+        "Electronics & Communication Engineering (ECE):\n\nDuration: 4 years (8 semesters)\nSeats: 60\n\nKey Subjects:\n- Analog & Digital Electronics\n- Signal Processing\n- Communication Systems\n- VLSI Design\n- Microprocessors & Controllers\n- Embedded Systems\n- Wireless Networks\n\nCareer: Electronics Engineer, Network Engineer, Embedded Systems Developer",
+        "ECE Program:\n📡 Duration: 4 years\n📡 Focus: Electronics, Communications, Signal Processing\n📡 Labs: Advanced electronics & communication labs\n📡 Placements: Electronics & Telecom companies\n\nIdeal for those interested in hardware and communications!"
       ]
     },
     {
-      "tag": "campus_canteen",
+      "tag": "course_mechanical",
       "patterns": [
-        "Canteen location",
-        "Where is canteen",
-        "Food court",
-        "Cafeteria where"
+        "Mechanical engineering",
+        "ME course",
+        "Tell me about mechanical",
+        "Mechanical details"
       ],
       "responses": [
-        "Main Canteen: Behind Admin Block, near the sports ground. Open: 8 AM - 6 PM",
-        "Canteen is located behind the Administration building. You'll see it near the basketball court!"
+        "Mechanical Engineering (ME):\n\nDuration: 4 years (8 semesters)\nSeats: 60\n\nKey Subjects:\n- Thermodynamics\n- Fluid Mechanics\n- Manufacturing Technology\n- Machine Design\n- CAD/CAM\n- Automobile Engineering\n- Robotics\n\nCareer: Design Engineer, Production Engineer, Automotive Engineer, HVAC Engineer",
+        "Mechanical Engineering:\n⚙️ Duration: 4 years\n⚙️ Focus: Design, Manufacturing, Thermal Systems\n⚙️ Labs: Workshop, CAD lab, Testing facilities\n⚙️ Placements: Automotive, Manufacturing, Energy sectors\n\nPerfect for those who love machines and innovation!"
       ]
     },
     {
-      "tag": "lost_found_report",
+      "tag": "course_syllabus",
       "patterns": [
-        "I lost my",
-        "Lost item",
-        "Can't find my",
-        "Missing phone",
-        "Lost wallet",
-        "Lost ID card",
-        "Lost books",
-        "Report lost item"
+        "Syllabus",
+        "Course syllabus",
+        "What will I study",
+        "Subjects in course",
+        "Curriculum",
+        "Course content",
+        "What subjects"
       ],
       "responses": [
-        "Sorry to hear that! Please describe what you lost and where you last saw it. I'll register it in our lost & found system.",
-        "I'll help you report it. Tell me: What item? Where did you lose it? When?",
-        "Lost item report: What did you lose and in which area of campus?"
+        "For detailed syllabus:\n\n1. Visit college website: www.college.edu.in\n2. Go to 'Academics' > 'Departments'\n3. Select your course\n4. Download syllabus PDF\n\nOR\n\nContact the respective department office:\n- CSE/ISE: Block A, 3rd Floor\n- ECE/EEE: Block B, 2nd Floor\n- ME/CE: Block C, 1st Floor\n\nWhich course syllabus do you need?",
+        "To get complete syllabus:\n\n📚 Visit department office\n📚 Download from college website under 'Academics'\n📚 Check university website (VTU/affiliated university)\n\nSyllabus includes:\n- Semester-wise subjects\n- Credit distribution\n- Elective options\n- Lab requirements\n\nWhich branch are you interested in?"
       ]
     },
     {
-      "tag": "lost_found_search",
+      "tag": "course_duration",
       "patterns": [
-        "Found items",
-        "Check found items",
-        "Anyone found",
-        "Search lost and found",
-        "Has anyone submitted"
+        "Course duration",
+        "How many years",
+        "How long is the course",
+        "Program duration",
+        "Length of course"
       ],
       "responses": [
-        "Let me check our found items database. What are you looking for?",
-        "I'll search! Describe the item you're looking for.",
-        "Found items this week: 2 ID cards, 1 water bottle, 3 notebooks. Is any of these yours?"
+        "Course Duration:\n\n🎓 BE/B.Tech: 4 years (8 semesters)\n🎓 M.Tech: 2 years (4 semesters)\n🎓 MBA: 2 years (4 semesters)\n\nEach semester is approximately 6 months:\n- Odd Semester: July-December\n- Even Semester: January-June\n\nWhich program are you asking about?",
+        "Program Duration:\n\nUndergraduate Engineering: 4 years\nPostgraduate (M.Tech/MBA): 2 years\n\nAcademic year has 2 semesters with exams, practicals, and project work."
       ]
     },
     {
-      "tag": "ride_offer",
+      "tag": "course_credits",
       "patterns": [
-        "I have a vehicle",
-        "Offering ride",
-        "I can give ride",
-        "Share my ride",
-        "Going to",
-        "Anyone need ride"
+        "Credit system",
+        "How many credits",
+        "Credits required",
+        "Credit structure"
       ],
       "responses": [
-        "Great! Where are you going and when? I'll post your ride offer.",
-        "Ride sharing activated! Tell me: Destination? Time? Available seats?",
-        "Nice! Share details: From where to where? What time? How many seats?"
+        "Credit System:\n\nBE/B.Tech requires 160+ credits for graduation:\n- Theory subjects: 3-4 credits each\n- Lab subjects: 1-2 credits each\n- Project: 6-10 credits\n\nEach semester: 20-24 credits\n\nYou must maintain minimum CGPA of 5.0 (on 10-point scale) to graduate.",
+        "Credit Requirements:\n\n✓ Total credits for BE: 160-180\n✓ Distributed across 8 semesters\n✓ Includes theory, lab, and project credits\n✓ Electives allow specialization\n✓ Minimum CGPA: 5.0\n\nCredits earned based on attendance, internals, and exam performance."
       ]
     },
     {
-      "tag": "ride_search",
+      "tag": "faculty",
       "patterns": [
-        "Need a ride",
-        "Looking for ride",
-        "Anyone going to",
-        "Ride available?",
-        "Can someone drop me",
-        "Transport help"
+        "Faculty",
+        "Teachers",
+        "Professors",
+        "Who teaches",
+        "Faculty details",
+        "Teaching staff"
       ],
       "responses": [
-        "I'll find rides for you! Where do you want to go and when?",
-        "Ride search ready! Tell me your destination and preferred time.",
-        "Available rides today: Bangalore City (2 PM), Whitefield (5 PM). Where do you need to go?"
+        "Our Faculty:\n\n- Highly qualified professors with PhD and M.Tech degrees\n- Industry experience in various domains\n- Published research in international journals\n- Student-friendly teaching approach\n\nFaculty-Student Ratio: 1:15\n\nFor specific department faculty list, visit college website or department office.",
+        "Teaching Staff:\n\n👨‍🏫 Experienced professors & associate professors\n👨‍🏫 Guest lecturers from industry\n👨‍🏫 Research-oriented faculty\n👨‍🏫 Regular workshops & training sessions\n\nOur faculty members are always available during office hours for doubt clarification!"
       ]
     },
     {
-      "tag": "canteen_menu",
+      "tag": "helpdesk_support",
       "patterns": [
-        "Menu",
-        "What's available in canteen",
-        "Today's menu",
-        "Food items",
-        "What can I eat",
-        "Canteen food"
+        "Need help",
+        "Support needed",
+        "How does this work",
+        "I'm confused",
+        "Don't understand",
+        "Can you explain",
+        "Help me with",
+        "I have a question"
       ],
       "responses": [
-        "Today's Menu:\n🍛 Meals: Veg (₹50), Non-veg (₹70)\n🍕 Snacks: Samosa (₹15), Sandwich (₹30)\n☕ Drinks: Tea (₹10), Coffee (₹15)\nWhat would you like to order?",
-        "Canteen Menu for today:\nBreakfast: Idli, Dosa, Poha\nLunch: Rice, Chapati, Curry\nSnacks: Pakora, Sandwich\nBeverages available!"
+        "I'm here to help! You can ask me about:\n\n✓ Admission process & eligibility\n✓ Exam schedules & results\n✓ Course details & syllabus\n✓ Fee structure & scholarships\n✓ Important dates & deadlines\n\nWhat specific information do you need?",
+        "Happy to assist! I can provide information on:\n\n📌 How to apply for admission\n📌 Exam dates and patterns\n📌 Available courses and programs\n📌 Documents required\n📌 Contact details\n\nJust ask me anything about college admissions, exams, or courses!"
       ]
     },
     {
-      "tag": "canteen_order",
+      "tag": "complaint",
       "patterns": [
-        "Order food",
-        "I want to order",
-        "Place order",
-        "Book food",
-        "Get me",
-        "I'll have"
+        "I have a complaint",
+        "Want to file a complaint",
+        "Issue with",
+        "Problem with",
+        "Not working properly",
+        "Report a problem",
+        "Something is wrong"
       ],
       "responses": [
-        "Sure! What would you like to order? (Menu: Meals/Snacks/Beverages)",
-        "Food order started! Tell me what you want and I'll place the order.",
-        "Ready to order! Choose from: Veg Meal, Non-veg Meal, Snacks, or Drinks?"
+        "I'm sorry you're facing an issue. To register a complaint:\n\n1. Visit the college office: Admin Block, Ground Floor\n2. Email: helpdesk@college.edu.in\n3. Call: +91-80-12345678 (9 AM - 5 PM)\n\nPlease provide details:\n- Nature of complaint\n- Department/person involved\n- Your contact information\n\nYour complaint will be addressed within 48 hours.",
+        "I understand your concern. Please file a formal complaint:\n\n📞 Helpdesk: +91-80-12345678\n📧 Email: complaints@college.edu.in\n🏢 Visit: Student Welfare Office (Admin Block)\n\nYou can also contact your HOD or class coordinator. What's the issue you're facing?"
       ]
     },
     {
-      "tag": "canteen_status",
+      "tag": "contact",
       "patterns": [
-        "Order status",
-        "Is my order ready",
-        "When will food be ready",
-        "How long for order"
+        "Contact details",
+        "Phone number",
+        "Email",
+        "How to contact",
+        "College address",
+        "Office contact"
       ],
       "responses": [
-        "Your order will be ready in 10 minutes! You can pick it up from Counter 2.",
-        "Food is being prepared! Estimated time: 8-10 minutes.",
-        "Almost ready! Your order number is #42. Please collect from main counter."
+        "College Contact Information:\n\n📍 Address: RNS Institute of Technology, Bangalore - 560098\n📞 Phone: +91-80-12345678\n📧 Email: info@rnsit.edu.in\n🌐 Website: www.rnsit.edu.in\n\nOffice Hours: 9:00 AM - 5:00 PM (Mon-Sat)\n\nFor admission queries: admissions@rnsit.edu.in",
+        "Get in Touch:\n\n🏢 RNS Institute of Technology\nChannasandra, Bangalore - 560098\n\n☎️ Main Office: 080-12345678\n☎️ Admission Cell: 080-23456789\n✉️ info@rnsit.edu.in\n\nVisit us or call during working hours!"
       ]
     },
     {
@@ -264,13 +398,12 @@
       "patterns": [
         "What can you do",
         "Your features",
-        "Help me",
         "What services",
-        "Mi camp features"
+        "How can you help"
       ],
       "responses": [
-        "I'm Mi Camp assistant! I can help with:\n1. 🚨 SOS Emergency\n2. 📚 Peer-to-Peer Help\n3. 🗺️ Campus Navigation\n4. 🔍 Lost & Found\n5. 🚗 Ride Sharing\n6. 🍔 Canteen Services\n\nWhat do you need?",
-        "Mi Camp features:\n- Emergency help (SOS)\n- Study help from peers\n- Find campus locations\n- Lost & Found services\n- Ride pooling\n- Order canteen food\n\nHow can I assist you?"
+        "I'm your College Helpdesk Assistant! I can help you with:\n\n1. 📝 Admissions - Process, eligibility, documents, deadlines\n2. 📅 Exams - Schedules, results, revaluation, admit cards\n3. 📚 Courses - Programs offered, syllabus, credits, faculty\n\nAsk me anything about college information!",
+        "College Helpdesk Services:\n\n✅ Admission guidance\n✅ Exam information\n✅ Course details\n✅ Fee structure\n✅ Scholarship info\n✅ Contact details\n✅ General queries\n\nHow can I assist you today?"
       ]
     }
   ]
