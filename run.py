@@ -22,7 +22,7 @@ def check_model_exists():
 
 def main():
     print("=" * 60)
-    print("Mi Camp - AI College Chatbot")
+    print("College Helpdesk - AI Chatbot")
     print("=" * 60)
 
     if not check_model_exists():

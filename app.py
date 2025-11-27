@@ -14,9 +14,9 @@ def load_chatbot():
             from src.chatbot import chatbot_response as cr
             chatbot_response = cr
             chatbot_loaded = True
-            print("✓ Chatbot model loaded successfully!")
+            print("[OK] Chatbot model loaded successfully!")
         except Exception as e:
-            print(f"✗ Error loading chatbot: {e}")
+            print(f"[ERROR] Error loading chatbot: {e}")
             print("Please train the model first by running: python src/train.py")
             return False
     return True
@@ -43,7 +43,7 @@ def health():
 
 if __name__ == "__main__":
     print("=" * 50)
-    print("Mi Camp Chatbot - Web Interface")
+    print("College Helpdesk Chatbot - Web Interface")
     print("=" * 50)
     print("\nServer starting at: http://127.0.0.1:5000")
     print("Or access at: http://localhost:5000")

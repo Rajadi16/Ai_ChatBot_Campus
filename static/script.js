@@ -2,11 +2,20 @@ function sendMessage() {
     const userInput = document.getElementById('userInput');
     const message = userInput.value.trim();
 
-    if (message === '') return;
+    if (message === '') {
+        // Shake animation for empty input
+        userInput.classList.add('shake');
+        setTimeout(() => userInput.classList.remove('shake'), 500);
+        return;
+    }
 
-    // Display user message
+    // Display user message with typing effect
     appendMessage(message, 'user-message');
     userInput.value = '';
+
+    // Disable input while processing
+    userInput.disabled = true;
+    document.getElementById('sendBtn').disabled = true;
 
     // Show typing indicator
     showTyping();
@@ -23,13 +32,20 @@ function sendMessage() {
     .then(data => {
         // Hide typing indicator
         hideTyping();
-        // Display bot response
-        appendMessage(data.response, 'bot-message');
+        // Display bot response with typing animation
+        typeMessage(data.response, 'bot-message');
+        // Re-enable input
+        userInput.disabled = false;
+        document.getElementById('sendBtn').disabled = false;
+        userInput.focus();
     })
     .catch(error => {
         hideTyping();
         console.error('Error:', error);
         appendMessage('Sorry, something went wrong. Please try again.', 'bot-message');
+        userInput.disabled = false;
+        document.getElementById('sendBtn').disabled = false;
+        userInput.focus();
     });
 }
 
@@ -45,6 +61,44 @@ function appendMessage(text, className) {
     messageDiv.appendChild(messageContent);
     chatBox.appendChild(messageDiv);
     chatBox.scrollTop = chatBox.scrollHeight;
+}
+
+// Typing animation for bot messages
+function typeMessage(text, className) {
+    const chatBox = document.getElementById('chatBox');
+    const messageDiv = document.createElement('div');
+    messageDiv.className = `message ${className}`;
+
+    const messageContent = document.createElement('div');
+    messageContent.className = 'message-content';
+
+    messageDiv.appendChild(messageContent);
+    chatBox.appendChild(messageDiv);
+
+    let index = 0;
+    const formattedText = text.replace(/\n/g, '<br>');
+    const tempDiv = document.createElement('div');
+    tempDiv.innerHTML = formattedText;
+    const plainText = tempDiv.textContent || tempDiv.innerText;
+
+    function type() {
+        if (index < plainText.length) {
+            const currentText = plainText.substring(0, index + 1);
+            messageContent.innerHTML = currentText.replace(/\n/g, '<br>');
+            index++;
+            chatBox.scrollTop = chatBox.scrollHeight;
+            setTimeout(type, 20); // Typing speed
+        } else {
+            // Once done, set full formatted text
+            messageContent.innerHTML = formattedText;
+            // Play receive sound
+            playSound('receiveSound');
+            // Add a subtle bounce animation
+            messageDiv.style.animation = 'slideIn 0.3s ease-out, bounce 0.5s ease-in-out 0.3s';
+        }
+    }
+
+    type();
 }
 
 function showTyping() {
@@ -85,6 +139,26 @@ function quickQuery(query) {
     sendMessage();
 }
 
+// Sound effects
+function playSound(soundId) {
+    const sound = document.getElementById(soundId);
+    if (sound) {
+        sound.currentTime = 0;
+        sound.play().catch(e => console.log('Sound play failed:', e));
+    }
+}
+
+// Message counter
+let messageCount = 0;
+
+// Enhanced sendMessage with sound
+const originalSendMessage = sendMessage;
+sendMessage = function() {
+    playSound('sendSound');
+    messageCount++;
+    originalSendMessage();
+}
+
 // Allow Enter key to send message
 document.getElementById('userInput').addEventListener('keypress', function(event) {
     if (event.key === 'Enter') {
@@ -95,4 +169,12 @@ document.getElementById('userInput').addEventListener('keypress', function(event
 // Auto-focus input on page load
 window.addEventListener('load', () => {
     document.getElementById('userInput').focus();
+
+    // Show welcome animation
+    setTimeout(() => {
+        const welcomeMsg = document.querySelector('.bot-message');
+        if (welcomeMsg) {
+            welcomeMsg.style.animation = 'slideIn 0.5s ease-out, bounce 1s ease-in-out 0.5s';
+        }
+    }, 500);
 });
