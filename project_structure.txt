@@ -1,0 +1,43 @@
+Mi Camp Chatbot - Project Structure
+
+Chatbot/
+│
+├── README.md                          # Project overview
+├── requirements.txt                   # Python dependencies
+│
+├── Phase1_CaseStudy.md               # Phase 1: Problem identification
+├── Phase2_Requirements.md            # Phase 2: Requirements gathering
+├── Phase3_ConversationFlow.md        # Phase 3: Design document
+│
+├── data/
+│   ├── intents.json                  # Training data (intents & responses)
+│   ├── campus_data.json              # Campus buildings, locations
+│   ├── canteen_menu.json             # Food menu data
+│   └── emergency_contacts.json       # Emergency numbers
+│
+├── models/
+│   ├── chatbot_model.h5              # Trained model
+│   ├── tokenizer.pkl                 # Tokenizer object
+│   └── label_encoder.pkl             # Label encoder
+│
+├── src/
+│   ├── train.py                      # Model training script
+│   ├── chatbot.py                    # Main chatbot logic
+│   ├── preprocess.py                 # Text preprocessing
+│   └── utils.py                      # Helper functions
+│
+├── app.py                            # Flask web application
+├── static/
+│   ├── style.css                     # Web interface styling
+│   └── script.js                     # Frontend interactions
+│
+├── templates/
+│   └── index.html                    # Chat interface HTML
+│
+├── tests/
+│   └── test_chatbot.py               # Test cases
+│
+└── docs/
+    ├── Phase4_Implementation.md      # Implementation details
+    ├── Phase5_Presentation.pptx      # Presentation slides
+    └── Phase6_FinalReport.pdf        # Final report

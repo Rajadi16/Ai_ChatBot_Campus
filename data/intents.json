@@ -1,0 +1,277 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good afternoon",
+        "Is anyone there?",
+        "Yo",
+        "Hola"
+      ],
+      "responses": [
+        "Hello! I'm Mi Camp assistant. How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Hey! I'm here to help with campus services. What do you need?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "See you later",
+        "Goodbye",
+        "Thanks bye",
+        "Exit",
+        "Quit"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "See you later! Take care!",
+        "Bye! Feel free to come back anytime!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks",
+        "Thank you",
+        "That's helpful",
+        "Thanks a lot",
+        "Appreciate it"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help!",
+        "Anytime! Let me know if you need anything else."
+      ]
+    },
+    {
+      "tag": "emergency_sos",
+      "patterns": [
+        "Emergency",
+        "Help me",
+        "SOS",
+        "I need urgent help",
+        "Call security",
+        "Medical emergency",
+        "Someone is hurt",
+        "Accident happened",
+        "I'm in danger",
+        "Quick help needed"
+      ],
+      "responses": [
+        "🚨 EMERGENCY ALERT! Campus Security: 9876543210 | Medical Help: 108 | Stay calm, help is on the way!",
+        "Emergency activated! Security Control Room: 080-12345678 | Share your location if possible.",
+        "SOS received! Contact Security: 9876543210 immediately. Medical emergency? Call 108."
+      ]
+    },
+    {
+      "tag": "peer_help",
+      "patterns": [
+        "I need help with studies",
+        "Doubt in subject",
+        "Can someone help me with",
+        "Need study partner",
+        "Looking for tutor",
+        "Help with assignment",
+        "Doubt clearance",
+        "Study group",
+        "Anyone good at math?",
+        "Need help in programming"
+      ],
+      "responses": [
+        "I can connect you with peer helpers! Which subject do you need help with? (Math/Physics/Programming/etc.)",
+        "Great! Students are here to help. Tell me your subject and I'll find someone for you.",
+        "Peer-to-Peer help available! What topic are you struggling with?"
+      ]
+    },
+    {
+      "tag": "campus_navigation",
+      "patterns": [
+        "Where is",
+        "How to reach",
+        "Location of",
+        "Find department",
+        "CSE department location",
+        "Library where",
+        "Canteen location",
+        "Principal office",
+        "Computer lab",
+        "Directions to",
+        "Show me the way"
+      ],
+      "responses": [
+        "I can help you find any location on campus! Which building/department are you looking for?",
+        "Campus navigation ready! Tell me where you want to go.",
+        "I'll guide you! What location do you need? (CSE Dept/Library/Canteen/Labs/Admin Block)"
+      ]
+    },
+    {
+      "tag": "campus_cse",
+      "patterns": [
+        "CSE department",
+        "Computer science",
+        "Where is CSE",
+        "CS department location"
+      ],
+      "responses": [
+        "CSE Department: Main Block, 3rd Floor, Room 301-320. Take the east staircase.",
+        "Computer Science Dept is on 3rd floor of Main Building. Office timings: 9 AM - 5 PM"
+      ]
+    },
+    {
+      "tag": "campus_library",
+      "patterns": [
+        "Library",
+        "Where is library",
+        "Library location",
+        "Central library"
+      ],
+      "responses": [
+        "Central Library: Ground Floor, Academic Block A. Open: 8 AM - 8 PM on weekdays.",
+        "Library is in Academic Block A, ground floor. Entry from main gate side."
+      ]
+    },
+    {
+      "tag": "campus_canteen",
+      "patterns": [
+        "Canteen location",
+        "Where is canteen",
+        "Food court",
+        "Cafeteria where"
+      ],
+      "responses": [
+        "Main Canteen: Behind Admin Block, near the sports ground. Open: 8 AM - 6 PM",
+        "Canteen is located behind the Administration building. You'll see it near the basketball court!"
+      ]
+    },
+    {
+      "tag": "lost_found_report",
+      "patterns": [
+        "I lost my",
+        "Lost item",
+        "Can't find my",
+        "Missing phone",
+        "Lost wallet",
+        "Lost ID card",
+        "Lost books",
+        "Report lost item"
+      ],
+      "responses": [
+        "Sorry to hear that! Please describe what you lost and where you last saw it. I'll register it in our lost & found system.",
+        "I'll help you report it. Tell me: What item? Where did you lose it? When?",
+        "Lost item report: What did you lose and in which area of campus?"
+      ]
+    },
+    {
+      "tag": "lost_found_search",
+      "patterns": [
+        "Found items",
+        "Check found items",
+        "Anyone found",
+        "Search lost and found",
+        "Has anyone submitted"
+      ],
+      "responses": [
+        "Let me check our found items database. What are you looking for?",
+        "I'll search! Describe the item you're looking for.",
+        "Found items this week: 2 ID cards, 1 water bottle, 3 notebooks. Is any of these yours?"
+      ]
+    },
+    {
+      "tag": "ride_offer",
+      "patterns": [
+        "I have a vehicle",
+        "Offering ride",
+        "I can give ride",
+        "Share my ride",
+        "Going to",
+        "Anyone need ride"
+      ],
+      "responses": [
+        "Great! Where are you going and when? I'll post your ride offer.",
+        "Ride sharing activated! Tell me: Destination? Time? Available seats?",
+        "Nice! Share details: From where to where? What time? How many seats?"
+      ]
+    },
+    {
+      "tag": "ride_search",
+      "patterns": [
+        "Need a ride",
+        "Looking for ride",
+        "Anyone going to",
+        "Ride available?",
+        "Can someone drop me",
+        "Transport help"
+      ],
+      "responses": [
+        "I'll find rides for you! Where do you want to go and when?",
+        "Ride search ready! Tell me your destination and preferred time.",
+        "Available rides today: Bangalore City (2 PM), Whitefield (5 PM). Where do you need to go?"
+      ]
+    },
+    {
+      "tag": "canteen_menu",
+      "patterns": [
+        "Menu",
+        "What's available in canteen",
+        "Today's menu",
+        "Food items",
+        "What can I eat",
+        "Canteen food"
+      ],
+      "responses": [
+        "Today's Menu:\n🍛 Meals: Veg (₹50), Non-veg (₹70)\n🍕 Snacks: Samosa (₹15), Sandwich (₹30)\n☕ Drinks: Tea (₹10), Coffee (₹15)\nWhat would you like to order?",
+        "Canteen Menu for today:\nBreakfast: Idli, Dosa, Poha\nLunch: Rice, Chapati, Curry\nSnacks: Pakora, Sandwich\nBeverages available!"
+      ]
+    },
+    {
+      "tag": "canteen_order",
+      "patterns": [
+        "Order food",
+        "I want to order",
+        "Place order",
+        "Book food",
+        "Get me",
+        "I'll have"
+      ],
+      "responses": [
+        "Sure! What would you like to order? (Menu: Meals/Snacks/Beverages)",
+        "Food order started! Tell me what you want and I'll place the order.",
+        "Ready to order! Choose from: Veg Meal, Non-veg Meal, Snacks, or Drinks?"
+      ]
+    },
+    {
+      "tag": "canteen_status",
+      "patterns": [
+        "Order status",
+        "Is my order ready",
+        "When will food be ready",
+        "How long for order"
+      ],
+      "responses": [
+        "Your order will be ready in 10 minutes! You can pick it up from Counter 2.",
+        "Food is being prepared! Estimated time: 8-10 minutes.",
+        "Almost ready! Your order number is #42. Please collect from main counter."
+      ]
+    },
+    {
+      "tag": "features",
+      "patterns": [
+        "What can you do",
+        "Your features",
+        "Help me",
+        "What services",
+        "Mi camp features"
+      ],
+      "responses": [
+        "I'm Mi Camp assistant! I can help with:\n1. 🚨 SOS Emergency\n2. 📚 Peer-to-Peer Help\n3. 🗺️ Campus Navigation\n4. 🔍 Lost & Found\n5. 🚗 Ride Sharing\n6. 🍔 Canteen Services\n\nWhat do you need?",
+        "Mi Camp features:\n- Emergency help (SOS)\n- Study help from peers\n- Find campus locations\n- Lost & Found services\n- Ride pooling\n- Order canteen food\n\nHow can I assist you?"
+      ]
+    }
+  ]
+}
