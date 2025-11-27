@@ -56,7 +56,13 @@ function appendMessage(text, className) {
 
     const messageContent = document.createElement('div');
     messageContent.className = 'message-content';
-    messageContent.innerHTML = text.replace(/\n/g, '<br>');
+    // Ensure proper encoding of HTML entities
+    const escapedText = text.replace(/&/g, '&amp;')
+                           .replace(/</g, '&lt;')
+                           .replace(/>/g, '&gt;')
+                           .replace(/"/g, '&quot;')
+                           .replace(/'/g, '&#039;');
+    messageContent.innerHTML = escapedText.replace(/\n/g, '<br>');
 
     messageDiv.appendChild(messageContent);
     chatBox.appendChild(messageDiv);
@@ -76,7 +82,13 @@ function typeMessage(text, className) {
     chatBox.appendChild(messageDiv);
 
     let index = 0;
-    const formattedText = text.replace(/\n/g, '<br>');
+    // Ensure proper encoding of HTML entities
+    const escapedText = text.replace(/&/g, '&amp;')
+                           .replace(/</g, '&lt;')
+                           .replace(/>/g, '&gt;')
+                           .replace(/"/g, '&quot;')
+                           .replace(/'/g, '&#039;');
+    const formattedText = escapedText.replace(/\n/g, '<br>');
     const tempDiv = document.createElement('div');
     tempDiv.innerHTML = formattedText;
     const plainText = tempDiv.textContent || tempDiv.innerText;
@@ -84,15 +96,19 @@ function typeMessage(text, className) {
     function type() {
         if (index < plainText.length) {
             const currentText = plainText.substring(0, index + 1);
-            messageContent.innerHTML = currentText.replace(/\n/g, '<br>');
+            // Ensure proper encoding during typing
+            const escapedCurrentText = currentText.replace(/&/g, '&amp;')
+                                                 .replace(/</g, '&lt;')
+                                                 .replace(/>/g, '&gt;')
+                                                 .replace(/"/g, '&quot;')
+                                                 .replace(/'/g, '&#039;');
+            messageContent.innerHTML = escapedCurrentText.replace(/\n/g, '<br>');
             index++;
             chatBox.scrollTop = chatBox.scrollHeight;
             setTimeout(type, 20); // Typing speed
         } else {
             // Once done, set full formatted text
             messageContent.innerHTML = formattedText;
-            // Play receive sound
-            playSound('receiveSound');
             // Add a subtle bounce animation
             messageDiv.style.animation = 'slideIn 0.3s ease-out, bounce 0.5s ease-in-out 0.3s';
         }
@@ -132,31 +148,13 @@ function clearChat() {
             </div>
         </div>
     `;
+    // Ensure scroll position is at the top after clearing
+    chatBox.scrollTop = 0;
 }
 
 function quickQuery(query) {
     document.getElementById('userInput').value = query;
     sendMessage();
-}
-
-// Sound effects
-function playSound(soundId) {
-    const sound = document.getElementById(soundId);
-    if (sound) {
-        sound.currentTime = 0;
-        sound.play().catch(e => console.log('Sound play failed:', e));
-    }
-}
-
-// Message counter
-let messageCount = 0;
-
-// Enhanced sendMessage with sound
-const originalSendMessage = sendMessage;
-sendMessage = function() {
-    playSound('sendSound');
-    messageCount++;
-    originalSendMessage();
 }
 
 // Allow Enter key to send message

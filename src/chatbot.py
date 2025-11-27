@@ -3,13 +3,21 @@ import numpy as np
 import pickle
 import nltk
 from nltk.stem import WordNetLemmatizer
+import os
+import sys
+
+# Suppress TensorFlow warnings and redirect stdout to avoid Windows flush error
+os.environ['TF_CPP_MIN_LOG_LEVEL'] = '3'
+import tensorflow as tf
+tf.get_logger().setLevel('ERROR')
+
 from tensorflow.keras.models import load_model
 import random
 
 lemmatizer = WordNetLemmatizer()
 
 # Load trained model and data
-model = load_model('models/chatbot_model.h5')
+model = load_model('models/chatbot_model.h5', compile=False)
 intents = json.load(open('data/intents.json', encoding='utf-8'))
 words = pickle.load(open('models/words.pkl', 'rb'))
 classes = pickle.load(open('models/classes.pkl', 'rb'))
@@ -33,7 +41,7 @@ def bag_of_words(sentence):
 def predict_class(sentence):
     """Predict the intent class"""
     bow = bag_of_words(sentence)
-    res = model.predict(np.array([bow]))[0]
+    res = model.predict(np.array([bow]), verbose=0)[0]
     ERROR_THRESHOLD = 0.25
 
     results = [[i, r] for i, r in enumerate(res) if r > ERROR_THRESHOLD]

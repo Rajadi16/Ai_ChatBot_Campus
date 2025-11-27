@@ -66,11 +66,21 @@
         "Application process",
         "How to enroll",
         "Admission procedure",
-        "I want to apply"
+        "I want to apply",
+        "More about admission",
+        "Tell me more about admission",
+        "Additional admission info",
+        "More admission details",
+        "What else about admission",
+        "RNSIT admission",
+        "Admission 2025"
       ],
       "responses": [
-        "The admission process:\n1. Fill online application form on our website\n2. Submit required documents\n3. Pay application fee\n4. Attend entrance exam/interview\n5. Wait for merit list\n6. Complete admission formalities\n\nWhat specific information do you need?",
-        "To apply for admission:\n- Visit our official website\n- Complete the online application\n- Upload documents (10th, 12th marksheets, ID proof)\n- Pay application fee (₹500)\n- Check admission schedule for entrance test dates\n\nNeed help with any specific step?"
+        "RNSIT Admissions 2025 are OPEN!\n\n🎓 For B.E. Programs:\n✅ KCET (College Code: E118)\n✅ COMEDK (College Code: E104)\n✅ JEE Main\n\n🎓 For PG Programs (M.Tech/MCA/MBA):\n✅ PGCET\n✅ KMAT (for MBA)\n✅ GATE (for M.Tech)\n\n📋 Required Documents:\n- 10th & 12th marks cards\n- Entrance exam rank card (KCET/COMEDK/JEE)\n- Aadhaar card\n- Transfer Certificate (TC)\n- Migration Certificate (for non-Karnataka students)\n- 5 passport-size photographs\n\n📞 Contact Admissions: 080-24410020/1\n📧 Email: admissions@rnsit.ac.in\n🌐 Visit: www.rnsit.ac.in\n\nWhat specific information do you need?",
+        "RNSIT Admission Process:\n\n📌 Step 1: Entrance Exam\n- Appear for KCET/COMEDK/JEE Main\n- Note your rank\n\n📌 Step 2: Counseling\n- Register for online counseling\n- Upload required documents\n- Fill branch preferences\n\n📌 Step 3: Seat Allotment\n- Check allotment results\n- Download allotment letter\n\n📌 Step 4: Fee Payment & Admission\n- Pay fees within deadline\n- Visit RNSIT campus with originals\n- Complete admission formalities\n\n📌 Management Quota:\n- Available for limited seats\n- Karnataka students with 7-year study certificate prioritized\n- Direct admission (no entrance exam required)\n- Higher fee structure applies\n\n📞 Admissions Office: 080-24410020/1\n📧 admissions@rnsit.ac.in",
+        "RNSIT - About the Institution:\n\n🏛️ Established: 2001\n🏛️ Location: Channasandra, R R Nagar, Bengaluru - 560098\n🏛️ Affiliation: VTU (Visvesvaraya Technological University)\n🏛️ Status: Autonomous College\n\n🌟 Total Seats: 1740+ (UG + PG)\n🌟 Programs: 8 B.E., 2 M.Tech, MCA, MBA\n\n💼 Placements 2025:\n- Total Offers: 795+\n- Highest CTC: ₹41.642 LPA\n- Average CTC: Competitive packages\n- Top Recruiters: TCS, Infosys, Wipro, Accenture, Amazon, Microsoft, etc.\n\n📊 Admission Codes:\n- KCET: E118\n- COMEDK: E104\n\n🌐 Website: www.rnsit.ac.in\n📞 Contact: 080-28611880/1/2\n\nProud to be part of RNS family!",
+        "Required Documents for RNSIT Admission:\n\n✅ Academic Documents:\n1. 10th Standard Marks Card (Original + 2 copies)\n2. 12th/PUC Marks Card (Original + 2 copies)\n3. Entrance Exam Rank Card (KCET/COMEDK/JEE)\n4. Previous Semester Marks Cards (for PG)\n\n✅ Personal Documents:\n5. Aadhaar Card (Original + 2 copies)\n6. Transfer Certificate from previous institution\n7. Migration Certificate (for non-Karnataka students)\n8. Study Certificate (for management quota - 7 years Karnataka domicile)\n\n✅ Other Requirements:\n9. 5 Passport-size photographs (recent)\n10. Category Certificate (SC/ST/OBC) if applicable\n11. Income Certificate (for scholarship)\n12. Demand Draft/Online payment receipt (fee payment)\n\n📝 Note: Bring all originals for verification!\n\n📞 For queries: 080-24410020/1\n📧 admissions@rnsit.ac.in",
+        "RNSIT Management Quota Admission:\n\n🎯 Who Can Apply:\n- Students without KCET/COMEDK/JEE ranks\n- Students seeking direct admission\n- Priority: Karnataka students with 7-year study certificate\n\n📋 Requirements:\n- 10th & 12th marks cards\n- Minimum 45% in PCM (40% for SC/ST)\n- Aadhaar, TC, Migration certificate\n- 5 passport photos\n- Karnataka domicile proof (if claiming priority)\n\n💰 Fee Structure:\n- Higher than KCET/COMEDK quota\n- Varies by branch (₹1L - ₹8L/year)\n- CSE/AI-ML branches: Premium fees\n- Civil Engineering: Lowest fees\n\n⚡ Admission Process:\n1. Contact admission office: 080-24410020/1\n2. Submit documents\n3. Pay fees\n4. Collect admission letter\n\n📧 Email: admissions@rnsit.ac.in\n🌐 www.rnsit.ac.in\n\nAdmissions open now for 2025!"
       ]
     },
     {
@@ -132,11 +142,15 @@
         "Tuition fees",
         "How much to pay",
         "Cost of admission",
-        "Fee details"
+        "Fee details",
+        "Management quota fees",
+        "KCET fees",
+        "COMEDK fees"
       ],
       "responses": [
-        "Fee Structure (Annual):\n\nBE/B.Tech: ₹1,20,000\n- Tuition Fee: ₹1,00,000\n- Other charges: ₹20,000\n\nAdditional:\n- Application Fee: ₹500\n- Admission Fee: ₹5,000 (one-time)\n- Caution Deposit: ₹5,000 (refundable)\n\nScholarships available for eligible students!",
-        "College Fee Details:\n💰 Tuition: ₹1,00,000/year\n💰 Development Fee: ₹15,000\n💰 Lab Fee: ₹5,000\n\nTotal: ₹1,20,000 per academic year\n\nFee concessions available for SC/ST and economically weaker sections."
+        "RNSIT Fee Structure 2025-26 (Management Quota - 1st Year B.E.):\n\n💰 CSE / CSE-AI/ML:\n   Annual Tuition: ₹7,50,000\n   1st Year Total: ~₹8,00,000\n\n💰 CSE-Data Science:\n   Annual Tuition: ₹6,00,000\n   1st Year Total: ~₹6,50,000\n\n💰 CSE-Cyber Security / ECE:\n   Annual Tuition: ₹4,50,000\n   1st Year Total: ~₹5,00,000\n\n💰 EEE:\n   Annual Tuition: ₹3,00,000\n   1st Year Total: ~₹3,50,000\n\n💰 Mechanical Engineering:\n   Annual Tuition: ₹2,00,000\n   1st Year Total: ~₹2,50,000\n\n💰 Civil Engineering:\n   Annual Tuition: ₹1,00,000 (post-scholarship)\n   1st Year Total: ~₹1,50,000\n\n📝 Additional Costs (~₹50,000):\n- Uniform: ₹2,500 (one-time)\n- Books: ₹2,500/year\n- Exam Fees: ₹5,000/semester\n- University/Skill Development fees extra\n\n📞 For KCET/COMEDK quota fees (much lower): Contact 080-24410020",
+        "RNSIT Fee Comparison by Quota:\n\n🎯 KCET Quota (Government Seat):\n- CSE/ISE: ~₹1,00,000 - ₹1,26,000/year\n- ECE/EEE: ~₹85,000 - ₹1,10,000/year\n- Mechanical/Civil: ~₹75,000 - ₹95,000/year\n✅ Most economical option\n✅ Based on KCET rank (Code: E118)\n\n🎯 COMEDK Quota:\n- Similar to KCET fees\n- Based on COMEDK rank (Code: E104)\n- Seat allocation in multiple rounds\n\n🎯 Management Quota:\n- CSE/AI-ML: ₹7.5L - ₹8L/year\n- Other branches: ₹1L - ₹6L/year\n- Direct admission (no entrance exam)\n- Karnataka students prioritized\n\n💡 Tip: Try for KCET/COMEDK first for lower fees!\n\n📞 Fee Details: 080-24410020/1\n📞 Accounts: +91 90359 60355",
+        "RNSIT Additional Fee Components:\n\n📚 One-Time Fees (1st Year):\n- Admission Fee: Variable\n- Uniform: ₹2,500\n- ID Card & Library: ₹1,000\n- Caution Deposit: ₹5,000 (refundable)\n\n📚 Annual Fees:\n- Books & Study Materials: ₹2,500\n- Lab Fees: Included in tuition\n- Library Fee: Included\n\n📚 Per Semester:\n- Exam Fees: ₹5,000\n- University Fees: Variable\n- Skill Development: Extra\n\n🏨 Hostel (Optional):\n- Contact: +91 90359 60355\n- Separate fees apply\n- Boys & Girls hostels available\n\n📝 Total 1st Year = Tuition + ₹50,000 approx\n\n💳 Payment Modes:\n- Demand Draft\n- Online Transfer\n- Payment Gateway\n\n📧 Accounts: +91 90359 60355"
       ]
     },
     {
@@ -193,11 +207,13 @@
         "How to check results",
         "Result declaration",
         "When are results out",
-        "Result status"
+        "Result status",
+        "RNSIT results",
+        "VTU results"
       ],
       "responses": [
-        "Exam Results:\n\n- Results are usually declared within 30-45 days after exams\n- Check on college website: www.college.edu.in/results\n- Enter your Roll Number and Date of Birth\n- Results also displayed on department notice boards\n\nFor any discrepancies, contact the examination cell within 7 days.",
-        "To check your results:\n1. Visit college website\n2. Go to 'Examinations' > 'Results'\n3. Enter credentials (Roll No. & DOB)\n4. Download marksheet\n\nResults typically available 4-6 weeks after exams. You'll receive SMS notification!"
+        "RNSIT/VTU Exam Results:\n\n📊 How to Check Results:\n1. Visit: rnsit-results.contineo.in:4041\n2. Or check VTU official site: vtu.ac.in\n3. Enter your USN (University Seat Number)\n4. Download your marks card\n\n📅 Timeline:\n- Results declared 30-45 days after exams\n- VTU timetable: Check vtu.ac.in\n- Recent exams: Dec 2025 - Jan 2026\n- Makeup exams: March 2025 (as per notifications)\n\n📢 Notifications:\n- Check RNSIT homepage for updates\n- VTU results section\n- SMS alerts sent to registered mobile\n\nFor discrepancies: Contact examination cell within 7 days",
+        "To Check RNSIT Results:\n\n🌐 Official Result Portal:\n   rnsit-results.contineo.in:4041\n\n🌐 VTU Results:\n   vtu.ac.in (Results section)\n\n📝 Required:\n- University Seat Number (USN)\n- Date of Birth (for some portals)\n\n📅 VTU Exam Schedule:\n- Dec 2025 - Jan 2026 (Multiple phases)\n- Timetables on vtu.ac.in\n- Makeup exams: Check RNSIT notifications\n\n📞 Exam Cell: 080-28611880\n🌐 www.rnsit.ac.in\n\nResults typically available 4-6 weeks after exams!"
       ]
     },
     {
@@ -238,11 +254,15 @@
         "Programs offered",
         "What can I study",
         "Courses in college",
-        "Degree programs"
+        "Degree programs",
+        "RNSIT courses",
+        "Branches available",
+        "All courses"
       ],
       "responses": [
-        "Courses Offered:\n\nUndergraduate (BE/B.Tech):\n- Computer Science Engineering (CSE)\n- Electronics & Communication (ECE)\n- Mechanical Engineering (ME)\n- Civil Engineering (CE)\n- Information Science (ISE)\n\nPostgraduate (M.Tech):\n- Computer Science\n- VLSI Design\n- Structural Engineering\n\nWhich course interests you?",
-        "Available Programs:\n\n🎓 BE/B.Tech (4 years):\n- CSE, ISE, ECE, EEE, ME, CE\n\n🎓 M.Tech (2 years):\n- Computer Science, Digital Electronics, Structural Engineering\n\n🎓 MBA (2 years)\n\nTell me which one you'd like to know more about!"
+        "RNSIT Courses Offered (Total: 1740+ Seats):\n\n🎓 Undergraduate B.E. Programs (8 Branches):\n\n1. Computer Science Engineering (CSE) - 180 seats\n2. Information Science Engineering (ISE) - 180 seats\n3. Computer Science - AI & ML - Intake varies\n4. Computer Science - Data Science - Intake varies\n5. Computer Science - Cyber Security - Intake varies\n6. Electronics & Communication (ECE) - 180 seats\n7. Electrical & Electronics (EEE) - 60 seats\n8. Electronics & Instrumentation (E&I) - 60 seats\n9. Mechanical Engineering - 180 seats\n10. Civil Engineering - 60 seats\n\n🎓 Postgraduate Programs:\n\n11. M.Tech (2 programs) - Various specializations\n12. MCA (Master of Computer Applications)\n13. MBA (Master of Business Administration)\n\nDuration: B.E. - 4 years | PG - 2 years\n\nWhich course interests you?",
+        "RNSIT Branch-wise Seat Details:\n\n💻 Computer Science Family:\n- CSE (Core): 180 seats\n- ISE: 180 seats\n- CSE - AI & ML: High demand branch\n- CSE - Data Science: Emerging field\n- CSE - Cyber Security: Niche specialization\n\n📡 Electronics Family:\n- ECE: 180 seats\n- EEE: 60 seats\n- Electronics & Instrumentation: 60 seats\n\n⚙️ Core Engineering:\n- Mechanical Engineering: 180 seats\n- Civil Engineering: 60 seats\n\n🎯 Total UG Seats: 1740+\n\n📚 PG Programs:\n- M.Tech, MCA, MBA (2 years each)\n\n📊 VTU Affiliation | Autonomous Status\n📊 KCET Code: E118 | COMEDK Code: E104\n\n🌐 www.rnsit.ac.in",
+        "Popular Branches at RNSIT:\n\n🔥 Top Demanding Branches:\n1. CSE - AI & ML (Highest fees, Best placements)\n2. Computer Science Engineering (Core CSE)\n3. Information Science Engineering\n4. CSE - Data Science\n\n⚡ High Placement Branches:\n- CSE Family: 95%+ placement rate\n- ECE: 85%+ placement rate\n- EEE: 80%+ placement rate\n\n💼 Placements 2025:\n- 795+ offers received\n- Highest CTC: ₹41.642 LPA\n- Companies: Amazon, Microsoft, TCS, Infosys, Wipro, Accenture, etc.\n\n🏗️ Core Engineering:\n- Mechanical: Strong industry connections\n- Civil: Government sector opportunities\n\n📞 Course Counseling: 080-24410020\n📧 admissions@rnsit.ac.in\n\nChoose wisely based on your interest!"
       ]
     },
     {
@@ -386,11 +406,32 @@
         "Email",
         "How to contact",
         "College address",
-        "Office contact"
+        "Office contact",
+        "Where is RNSIT",
+        "RNSIT location",
+        "College location"
       ],
       "responses": [
-        "College Contact Information:\n\n📍 Address: RNS Institute of Technology, Bangalore - 560098\n📞 Phone: +91-80-12345678\n📧 Email: info@rnsit.edu.in\n🌐 Website: www.rnsit.edu.in\n\nOffice Hours: 9:00 AM - 5:00 PM (Mon-Sat)\n\nFor admission queries: admissions@rnsit.edu.in",
-        "Get in Touch:\n\n🏢 RNS Institute of Technology\nChannasandra, Bangalore - 560098\n\n☎️ Main Office: 080-12345678\n☎️ Admission Cell: 080-23456789\n✉️ info@rnsit.edu.in\n\nVisit us or call during working hours!"
+        "RNS Institute of Technology Contact Information:\n\n📍 Address: Dr. Vishnuvardhan Road, Channasandra, R R Nagar Post, Bengaluru - 560098\n\n📞 Main Office: 080-28611880 / 080-28611881 / 080-28611882\n📞 Admissions: 080-24410020 / 080-24410021\n📞 Accounts: +91 90359 60355\n\n📧 Principal: principal@rnsit.ac.in\n📧 Admissions: admissions@rnsit.ac.in\n\n🌐 Website: www.rnsit.ac.in\n\nOffice Hours: 9:00 AM - 5:00 PM (Mon-Sat)",
+        "Get in Touch with RNSIT:\n\n🏢 RNS Institute of Technology\nDr. Vishnuvardhan Road, Channasandra\nR R Nagar Post, Bengaluru - 560098\n\n☎️ Main: 080-28611880/1/2\n☎️ Admissions: 080-24410020/1\n☎️ Accounts: +91 90359 60355\n\n✉️ principal@rnsit.ac.in\n✉️ admissions@rnsit.ac.in\n\n🌐 www.rnsit.ac.in\n\nEstablished: 2001\nAffiliation: VTU (Autonomous)\n\nVisit us during working hours!"
+      ]
+    },
+    {
+      "tag": "cutoff",
+      "patterns": [
+        "Cutoff",
+        "Required rank",
+        "KCET cutoff",
+        "COMEDK cutoff",
+        "What rank needed",
+        "Minimum rank",
+        "Cutoff ranks",
+        "Closing ranks",
+        "RNSIT cutoff"
+      ],
+      "responses": [
+        "RNSIT Cutoff Ranks (Recent Years - General Merit):\n\n📊 KCET Cutoffs (2023-24):\n- CSE: ~7,500 - 9,300\n- ISE: ~13,000 - 15,000\n- ECE: ~13,000 - 15,000\n- EEE: ~25,000 - 30,000\n- Mechanical: ~35,000 - 40,000\n- Civil: ~45,000 - 50,000\n\n📊 COMEDK Cutoffs (2023-25):\n- CSE: ~9,000 - 17,000\n- ISE/ECE: ~18,000 - 25,000\n- Other branches: Higher ranks accepted\n\n📝 Notes:\n- Cutoffs vary each year\n- Category-wise reservations apply\n- Management quota: No cutoff required\n\n📞 Latest cutoffs: 080-24410020\n🌐 www.rnsit.ac.in",
+        "Understanding RNSIT Cutoffs:\n\n🎯 KCET (College Code: E118):\n- Top branches (CSE/ISE): Below 15,000 rank\n- ECE family: 15,000 - 25,000\n- Mechanical/Civil: Above 35,000\n- Varies by category (GM/SC/ST/OBC)\n\n🎯 COMEDK (College Code: E104):\n- CSE: Single digit thousands to 17k\n- Other branches: More relaxed\n- Similar quota system as KCET\n\n💡 Tips:\n- Apply early in counseling\n- Fill multiple branch preferences\n- Check previous year trends\n- Cutoffs fluctuate ±2000 ranks\n\n🔄 Management Quota Alternative:\n- No entrance exam required\n- Direct admission available\n- Higher fees apply\n\n📧 admissions@rnsit.ac.in"
       ]
     },
     {
@@ -399,11 +440,13 @@
         "What can you do",
         "Your features",
         "What services",
-        "How can you help"
+        "How can you help",
+        "About you",
+        "What information"
       ],
       "responses": [
-        "I'm your College Helpdesk Assistant! I can help you with:\n\n1. 📝 Admissions - Process, eligibility, documents, deadlines\n2. 📅 Exams - Schedules, results, revaluation, admit cards\n3. 📚 Courses - Programs offered, syllabus, credits, faculty\n\nAsk me anything about college information!",
-        "College Helpdesk Services:\n\n✅ Admission guidance\n✅ Exam information\n✅ Course details\n✅ Fee structure\n✅ Scholarship info\n✅ Contact details\n✅ General queries\n\nHow can I assist you today?"
+        "I'm your RNSIT Helpdesk Assistant! I can help you with:\n\n1. 📝 Admissions - Process, eligibility, documents, deadlines, cutoffs\n2. 📅 Exams - Schedules, results, revaluation, VTU timetables\n3. 📚 Courses - All 8 B.E. programs, PG courses, seat details\n4. 💰 Fees - KCET, COMEDK, Management quota fee structures\n5. 📞 Contact - Phone numbers, email, office locations\n6. 🎓 College Info - About RNSIT, placements, facilities\n\nAsk me anything about RNS Institute of Technology!",
+        "RNSIT College Helpdesk Services:\n\n✅ Admission guidance (KCET/COMEDK/Management quota)\n✅ Exam information (VTU schedule, results portal)\n✅ Course details (CSE, ECE, AI-ML, etc.)\n✅ Fee structure (All quotas)\n✅ Cutoff ranks (KCET & COMEDK)\n✅ Scholarship info\n✅ Contact details\n✅ Placement statistics\n\n🏛️ About RNSIT:\n- Established: 2001\n- Location: Bengaluru - 560098\n- Affiliation: VTU (Autonomous)\n- Total Seats: 1740+\n- Placements 2025: 795 offers, ₹41.642 LPA highest\n\nHow can I assist you today?"
       ]
     }
   ]

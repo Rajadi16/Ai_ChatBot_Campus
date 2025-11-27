@@ -262,6 +262,8 @@ body {
     padding: 16px 20px;
     border-radius: 16px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 1;
 }
 
 .user-message {
@@ -269,15 +271,16 @@ body {
 }
 
 .user-message .message-content {
-    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%) !important;
     color: white;
     border-radius: 16px 16px 4px 16px;
 }
 
 .bot-message .message-content {
-    background: white;
+    background: white !important;
     border: 1px solid #e2e8f0;
     border-radius: 16px 16px 16px 4px;
+    position: relative;
 }
 
 .features-grid {
